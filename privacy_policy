@@ -1,0 +1,213 @@
+# Privacy Policy
+
+**Last Updated: May 10, 2026**
+
+## 1. Introduction
+
+Hangman Premium ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application Hangman Premium (the "App").
+
+By using the App, you agree to the collection and use of information in accordance with this policy. If you do not agree with this policy, please do not use the App.
+
+## 2. Information We Collect
+
+### 2.1 Information You Provide to Us
+
+**Authentication Data:**
+
+- When you sign in with Google, we receive your Google account email address, display name, and profile photo URL.
+- When you sign in with email, we collect your email address and password.
+- You may also play as a guest (anonymous), in which case a random anonymous identifier is generated.
+
+**Profile Data:**
+
+- Display name (which you can customize)
+- Profile photo (from your Google account, if applicable)
+
+### 2.2 Information Collected Automatically
+
+**Gameplay Data:**
+
+- Level, experience points (XP), and in-game coins balance
+- Number of games played, games won, and win rate
+- Current win streak and best win streak
+- Hint inventory and power-up usage (letter remover, combo shield)
+- Equipped cosmetic items (avatars, frames, themes, badges, titles)
+- Collection items unlocked and their unlock dates
+- Question progress across game modes and difficulty levels
+- Completed chapters, maps, and hotspots
+- Daily puzzle progress and daily challenge completion status
+- Daily login streak information
+- Lives remaining and last play time
+- Unlocked achievements
+
+**Social & Multiplayer Features:**
+
+- Trade listings you create (items offered, asking price)
+- Trade offers you make and receive
+- Museums you create, visit, and like
+- Leaderboard ranking data (displayed publicly)
+
+**Device & Usage Information:**
+
+- Device identifier (a randomly generated ID stored locally on your device)
+- Platform information (Android/iOS)
+- App version
+- Language preferences (UI language and content language)
+- Sound and music preference settings
+- Notification preference settings
+- Theme preference (light/dark/system)
+
+**Session & Interaction Data:**
+
+- Screens visited and navigation patterns
+- Session start time and duration
+- Button taps and feature usage
+- Tutorial progress and completion
+- Error events and crash data
+
+### 2.3 Advertising Data
+
+We use Google AdMob to display advertisements within the App. AdMob may collect:
+
+- Device information
+- Advertising identifiers (such as Google Advertising ID on Android or IDFA on iOS)
+- Coarse location data (for contextual ads)
+- Ad interaction data (whether you watched or skipped an ad)
+
+You can opt out of personalized advertising through your device settings:
+
+- **Android:** Settings → Google → Ads → Opt out of Ads Personalization
+- **iOS:** Settings → Privacy & Security → Apple Advertising → Turn off Personalized Ads
+
+### 2.4 Analytics Data
+
+We use **Mixpanel** to understand how users interact with our App. Mixpanel collects:
+
+- Event data (game starts, game completions, purchases, power-up usage, etc.)
+- User properties (level, experience, coins, games played, win rate, streaks, premium status, etc.)
+- Super properties (automatically attached to all events)
+- Screen view data
+
+We use **Sentry** for crash and error reporting. Sentry collects:
+
+- Error type, message, and stack trace
+- Device and OS information at the time of the error
+- The screen the user was on when the error occurred
+
+## 3. How We Use Your Information
+
+We use the collected information for the following purposes:
+
+- **To provide and maintain our App:** Process gameplay, save progress, manage authentication, sync data across devices.
+- **To improve user experience:** Analyze gameplay patterns to balance difficulty, understand feature usage, and identify areas for improvement.
+- **To operate leaderboards:** Display your public profile information (display name, level, score, equipped cosmetics) on global and weekly leaderboards.
+- **To facilitate social features:** Enable the trade marketplace, museum system, and other community features.
+- **To deliver advertisements:** Show relevant ads through Google AdMob to support the free version of the App.
+- **To communicate with you:** Send notifications about daily challenges, rewards, and app updates (if enabled).
+- **To detect and prevent fraud:** Monitor for cheating, abuse, or violations of our Terms of Service.
+- **To comply with legal obligations:** Respond to legal requests and enforce our policies.
+
+## 4. Data Storage
+
+### 4.1 Local Storage
+
+Most gameplay data (progress, settings, inventory, statistics) is stored locally on your device using:
+
+- **Hive** – a lightweight, fast key-value database for Flutter
+- **SharedPreferences** – for settings and preferences
+
+This local data allows you to play offline. Data stored locally on your device is not accessible to us unless you explicitly connect to the online services.
+
+### 4.2 Cloud Storage (Supabase)
+
+If you sign in with Google, email, or connect as a guest, your data may be synchronized with **Supabase**, our backend service provider. Data stored on Supabase includes:
+
+- User profile information (display name, photo URL, auth provider)
+- Leaderboard data (public gaming statistics)
+- Progression data for cross-device sync
+
+Supabase servers may be located in various regions. We use Supabase's secure infrastructure to protect your data.
+
+### 4.3 Third-Party Services Data Storage
+
+| Service      | Purpose                                         | Data Stored                                          |
+| ------------ | ----------------------------------------------- | ---------------------------------------------------- |
+| Supabase     | Backend, authentication, leaderboard, data sync | User profiles, progression data, leaderboard entries |
+| Mixpanel     | Analytics and user behavior tracking            | Event data, user properties, session data            |
+| Sentry       | Error tracking and crash reporting              | Error logs, device info, stack traces                |
+| Google AdMob | Advertising                                     | Ad interactions, advertising identifiers             |
+
+## 5. Data Sharing and Disclosure
+
+We do not sell your personal information. We may share your information in the following circumstances:
+
+- **Public Leaderboard:** Your display name, level, experience, games played, games won, win rate, current streak, best streak, coins balance, equipped avatar, equipped frame, premium status, and composite score are visible to other players on the leaderboard.
+- **Trade Marketplace:** Your trade listings (items offered, asking price) are visible to other players.
+- **Museum System:** Museum names, displayed items, entry fees, and like counts are visible to other players.
+- **Service Providers:** We share data with our third-party service providers (Supabase, Mixpanel, Sentry, Google AdMob) solely for the purposes described in this policy.
+- **Legal Requirements:** We may disclose your information if required to do so by law or in response to valid legal requests.
+
+## 6. Data Retention
+
+- **Local data:** Stored on your device until you clear the app data, uninstall the app, or use the "Reset to Defaults" option in Settings.
+- **Cloud data (Supabase):** Retained as long as your account exists. You may request deletion of your cloud data by contacting us (see Section 11).
+- **Analytics data (Mixpanel):** Retained according to Mixpanel's data retention policies.
+- **Error logs (Sentry):** Retained for a limited period for debugging purposes.
+
+## 7. Your Rights and Choices
+
+Depending on your jurisdiction, you may have the following rights:
+
+- **Access:** Request a copy of the personal data we hold about you.
+- **Correction:** Request correction of inaccurate personal data.
+- **Deletion:** Request deletion of your account and associated data.
+- **Data Portability:** Request your data in a portable format.
+- **Opt-out of Analytics:** You can opt out of Mixpanel tracking by contacting us.
+- **Opt-out of Personalized Ads:** Use your device's advertising settings.
+- **Withdraw Consent:** You can withdraw consent for data processing at any time.
+- **Notification Preferences:** Toggle notifications on/off in the App's Settings menu.
+
+To exercise any of these rights, contact us at the email address provided in Section 11.
+
+## 8. Children's Privacy
+
+Hangman Premium is a word puzzle game suitable for all ages. However, we do not knowingly collect personal information from children under the age of 13 (or the applicable age of digital consent in your country). If you are a parent or guardian and believe your child has provided us with personal information, please contact us, and we will take steps to delete such information.
+
+We encourage parents and guardians to monitor their children's online activities and to help enforce this policy by instructing their children never to provide personal information through the App without their permission.
+
+## 9. Security
+
+We implement appropriate technical and organizational measures to protect your personal information, including:
+
+- Secure HTTPS communication for all network requests
+- Authentication tokens for secure API access
+- Supabase's built-in security features (Row Level Security, encrypted connections)
+- Local data stored only on your device
+
+However, no method of electronic storage or transmission over the Internet is 100% secure. While we strive to protect your data, we cannot guarantee absolute security.
+
+## 10. International Data Transfers
+
+Your information may be transferred to and processed in countries other than your country of residence, including the United States, where our service providers' servers are located. These countries may have data protection laws that differ from the laws in your country. We take appropriate safeguards to ensure your personal information remains protected in accordance with this Privacy Policy.
+
+## 11. Contact Us
+
+If you have questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us at:
+
+**Email:** [info.hangman.game@gmail.com](mailto:support@hangmanpremium.com)
+
+We will respond to your inquiry within a reasonable timeframe.
+
+## 12. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. We will notify you of any changes by:
+
+- Posting the new Privacy Policy within the App
+- Updating the "Last Updated" date at the top of this policy
+- Providing an in-app notification for material changes
+
+You are advised to review this Privacy Policy periodically for any changes. Your continued use of the App after changes are posted constitutes your acceptance of the updated policy.
+
+***
+
+*This Privacy Policy was last updated on May 10, 2026.*
